@@ -1,0 +1,24 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <!-- View Appointments Servlet -->
+    <servlet>
+        <servlet-name>ViewAppointmentsServlet</servlet-name>
+        <servlet-class>com.hospital.ViewAppointmentsServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ViewAppointmentsServlet</servlet-name>
+        <url-pattern>/ViewAppointmentsServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- (Optional) You can also add your other servlets here, like AddDoctorServlet, etc. -->
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
